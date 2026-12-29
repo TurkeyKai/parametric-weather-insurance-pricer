@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parametric-weather-insurance-pricer"
+version = "0.1.0"
+description = "Parametric weather & catastrophe index insurance pricer (HDD/CDD, wind/rainfall triggers) + local LM Studio underwriting brief"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+
+[project.scripts]
+parametric-weather-insurance-pricer = "parametric_weather.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
